@@ -1,10 +1,12 @@
 ## Papers 
 
-1) Applications of sensory feedback in motorized upper extremity prosthesis: a review, Schofield JS, Evans K. R., Carey J. P., and Hebert J. S.,  Expert Rev. Med. Devices, 2014., 5:499–511
+1) Literature Review on Needs of Upper Limb Prosthesis Users”, Cordella F, Ciancio AL, Sacchetti R, Davalli A, Cutti AG, Guglielmelli E, Zollo L., 2016,“,  Front. Neurosci., vol. 10, May 2016.
 
-2) Membrane properties in small cutaneous nerve fibers in humans, Kristian Hennings, Ken Steffen Frahm, Laura Petrini, Ole K Andersen, Lars Arendt-Nielsen, Carsten D Mørch, Muscle Nerve, 2017, 55:195-201. 
+2) Applications of sensory feedback in motorized upper extremity prosthesis: a review, Schofield JS, Evans K. R., Carey J. P., and Hebert J. S.,  Expert Rev. Med. Devices, 2014., 5:499–511
 
-3) Preferential activation of small cutaneous fibers through small pin electrode also depends on the shape of a long duration electrical current, Hugosdottir R, Mørch CD, Andersen OK, Helgason T, Arendt-Nielsen L., BMC Neurosci. 2019, 20:48. 
+3) Membrane properties in small cutaneous nerve fibers in humans, Kristian Hennings, Ken Steffen Frahm, Laura Petrini, Ole K Andersen, Lars Arendt-Nielsen, Carsten D Mørch, Muscle Nerve, 2017, 55:195-201. 
+
+4) Preferential activation of small cutaneous fibers through small pin electrode also depends on the shape of a long duration electrical current, Hugosdottir R, Mørch CD, Andersen OK, Helgason T, Arendt-Nielsen L., BMC Neurosci. 2019, 20:48. 
 
 
 
