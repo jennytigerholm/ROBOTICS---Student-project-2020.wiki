@@ -1,4 +1,6 @@
-The protocol consists of ...## Pulse shapes
+The protocol consists of ...
+
+## Pulse shapes
 The perception and pain threshold will be estimated for eight different test pulses. The shapes of the six test pules are presented in the figure below:
 
 https://github.com/jennytigerholm/ION-CHANNELS---student-project-2020/blob/main/image.png
