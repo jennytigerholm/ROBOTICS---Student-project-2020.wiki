@@ -25,3 +25,5 @@ Voltage-gated ion channels
 Perception threshold tracking experiments 
 
 Sensory feedback 
+
+UP/DOWN method 
