@@ -26,4 +26,4 @@ Perception threshold tracking experiments
 
 Sensory feedback 
 
-UP/DOWN method 
+UP/DOWN method for estimating perception thresholds
