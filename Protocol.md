@@ -10,7 +10,7 @@ The subject will be stimulated with two different intensities of the test stimul
 All the test stimuli will be charge-balanced, which means a small current will be applied after the test stimuli to reduce acidification. 
 
 ## Estimation method
-The perception thresholds are estimated by the UP/DOWN method. The interstimulus interval will be randomly distributed between 2 seconds and 3 seconds. 
+The perception and pain thresholds are estimated by the UP/DOWN method. The interstimulus interval will be randomly distributed between 2 seconds and 3 seconds. 
 
 ## Electrode
 1) Patch electrode (designed for preferential activation of large fibers (non-pain fibers)
