@@ -32,4 +32,4 @@ An electrode will be placed on the arm.
 7) Estimation of the smallest intensity needed to differentiate the intensity of the four last test pulses 
 
 ### Controls: 
-1) Testing test stimui 3 
+1) Testing test pulse 3 
