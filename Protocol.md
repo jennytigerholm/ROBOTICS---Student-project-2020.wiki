@@ -7,7 +7,7 @@ https://github.com/jennytigerholm/ROBOTICS---Student-project-2020/blob/main/Robo
 Additionally, the smallest current need to differentiate a specific test stimulus intensity will be estimated. This will be done by the following procedure:
 The subject will be stimulated with two different intensities of the test stimulus. The subject will be asked to only press the button when the second stimulus is perceived to have a higher intensity. The first stimuli will be set to the mean of the perception and pain threshold, while the second intensity will be estimated by the UP/DOWN method.
 
-All the test stimuli will be change balance, which means a small current will be applied after the test stimuli to reduce acidification. 
+All the test stimuli will be charge-balanced, which means a small current will be applied after the test stimuli to reduce acidification. 
 
 ## Estimation method
 The perception thresholds are estimated by the UP/DOWN method. The interstimulus interval will be randomly distributed between 2 seconds and 3 seconds. 
