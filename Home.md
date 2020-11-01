@@ -1,1 +1,1 @@
-Welcome to the ROBOTICS---Student-project-2020 wiki!
+Welcome to the ROBOTICS student-project-2020 wiki!
