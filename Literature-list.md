@@ -12,18 +12,12 @@
 
 ##  Concepts to understand 
 
-Peripheral nerves
-
-Small and large peripheral nerves 
-
-Excitability
-
-Action potential 
-
 Voltage-gated ion channels
 
 Perception threshold tracking experiments 
 
 Sensory feedback 
+
+Electrical stimulation on the skin 
 
 UP/DOWN method for estimating perception thresholds
