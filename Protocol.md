@@ -15,7 +15,7 @@ The perception and pain thresholds are estimated by the UP/DOWN method. The inte
 The experiment consists of one experimental session, lasting approximately 1 hour.
 
 ## Procedure 
-### set up:
+### Set up:
 An electrode will be placed on the arm. 
 
 ### Tests: 
