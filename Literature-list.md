@@ -15,6 +15,8 @@
 
 Voltage-gated ion channels
 
+Phantom limb pain 
+
 Perception threshold tracking experiments 
 
 Sensory feedback 
